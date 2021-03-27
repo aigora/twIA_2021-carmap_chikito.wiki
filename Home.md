@@ -7,6 +7,6 @@
     - Partes del proyecto
     - Distribución del trabajo
 - Cronograma
-    - Reunión I 
+    - Reunión I (27-03-2021)
         - [Problema a resolver y requisitos funcionales](https://github.com/aigora/twIA_2021-carmap_chikito/wiki/Problema-a-resolver--y-requisitos-funcionales)
         - [Identificar los datos de entrada y salida](https://github.com/aigora/twIA_2021-carmap_chikito/wiki/Identificar-los-datos-de-entrada-y-de-salida)
