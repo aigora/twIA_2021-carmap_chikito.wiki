@@ -1,6 +1,6 @@
 Realizamos reuniones durante Semana Santa para empezar a dar forma al proyecto. Aquí se recogen los apartados de la tarea _Descripción detallada e identificación de sensores y actuadores_ de forma simultánea.
 ***
-## Identificación de los problemas a resolver
+## Identificación de los problemas a resolver y descripción de sensores y actuadores
 Planteamos los problemas a resolver por distintas partes del proyecto
 ### Robot
 * Intentaremos conectar el Arduino al ordenador por Bluetooth
