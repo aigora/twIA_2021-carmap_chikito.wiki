@@ -23,4 +23,4 @@ Coincidimos en que las especificaciones en el modo en que los valores obtenidos 
 * Velocidad de movimiento
     * Falta concretar las componentes y si habrá aceleración
 
-Ahora bien, la salida se hace por un par de motores. Estos se controlan mediante dos circuitos integrados (LB1641)[https://www.alldatasheet.com/datasheet-pdf/pdf/439406/SANYO/LB1641.html], unos drivers bidireccionales que se controlan mediante dos pines digitales cada uno.
+Ahora bien, la salida se hace por un par de motores. Estos se controlan mediante dos circuitos integrados [LB1641](https://www.alldatasheet.com/datasheet-pdf/pdf/439406/SANYO/LB1641.html), unos drivers bidireccionales que se controlan mediante dos pines digitales cada uno.
