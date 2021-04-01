@@ -20,7 +20,7 @@ Planteamos los problemas a resolver por distintas partes del proyecto
        * 'COMANDO='. Asigna un valor al comando.
     * Para poder usar estos comandos es necesario primero que el módulo bluetooth esté en modo configuración. Para ello hay que presionar durante los cinco primeros segundos de encendido el botón que tiene el módulo bluetooth hasta que los leds estén parpadeando de forma lenta, si parpadean rápido quiere decir que se encuentra en modo usuario.
     * Una vez subido el programa del bluetooth a la placa Arduino es necesario abrir el monitor serial y verificar la configuración de este: habilitar autoscroll, habilitar Ambos NL & CR en los ajustes de línea y ajustar la velocidad a 9600 baudios. Una vez hecho esto se puede empezar a configurar el módulo bluetooth con los comando 'AT' escribiéndolos en el monitor serial. Una vez finalizado el proceso de configuración se introduce el comando 'AT+RESET' para salir al modo usuario y poder emparejarlo mediante bluetooth.
-> [Imagen del programa base del módulo bluetooth.](file:///C:/Users/Lucas/Desktop/Info.PNG) 
+
   * @Celia-t22 se encarga de la parte del código en el PC
 Se intentará encontrar código en Internet que realice las funciones y un pequeño código de muestra que confirme el funcionamiento. No obstante, no se exige, ya que hay que definir si realmente es factible. No definimos sensores y actuadores para esta parte del proyecto de momento.
   * Queda realizar el control de motores, pero por motivos personales del grupo se pospone para cuando nos reagrupemos. Estos sí serán actuadores.
