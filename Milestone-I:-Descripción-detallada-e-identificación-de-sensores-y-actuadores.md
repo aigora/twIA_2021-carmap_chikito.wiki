@@ -20,11 +20,16 @@ Planteamos los problemas a resolver por distintas partes del proyecto
        * 'COMANDO='. Asigna un valor al comando.
     * Para poder usar estos comandos es necesario primero que el módulo bluetooth esté en modo configuración. Para ello hay que presionar durante los cinco primeros segundos de encendido el botón que tiene el módulo bluetooth hasta que los leds estén parpadeando de forma lenta, si parpadean rápido quiere decir que se encuentra en modo usuario.
     * Una vez subido el programa del bluetooth a la placa Arduino es necesario abrir el monitor serial y verificar la configuración de este: habilitar autoscroll, habilitar Ambos NL & CR en los ajustes de línea y ajustar la velocidad a 9600 baudios. Una vez hecho esto se puede empezar a configurar el módulo bluetooth con los comando 'AT' escribiéndolos en el monitor serial. Una vez finalizado el proceso de configuración se introduce el comando 'AT+RESET' para salir al modo usuario y poder emparejarlo mediante bluetooth.
+    * Programa básico del módulo bluetooth:
+      > ![](https://github.com/aigora/twIA_2021-carmap_chikito/blob/master/Images/Programa%20m%C3%B3dulo%20bluetooth.PNG)
 
   * @Celia-t22 se encarga de la parte del código en el PC
 Se intentará encontrar código en Internet que realice las funciones y un pequeño código de muestra que confirme el funcionamiento. No obstante, no se exige, ya que hay que definir si realmente es factible. No definimos sensores y actuadores para esta parte del proyecto de momento.
   * Queda realizar el control de motores, pero por motivos personales del grupo se pospone para cuando nos reagrupemos. Estos sí serán actuadores.
-  * Se pueden incluir sensores como opto acopladores para monitorizar el giro de las ruedas
+  * Se pueden incluir sensores como opto acopladores para monitorizar el giro de las ruedas.
+
+>Para completar la información relacionada con el robot se utilizará el [pdf](https://moodle.upm.es/titulaciones/oficiales/pluginfile.php/9266173/mod_resource/content/1/Comunicaci%C3%B3n_Bluetooth_Arduino_PC.pdf) de moodle sobre la comunicación con Arduino y PC mediante bluetooth y la [página web](https://geekytheory.com/como-usar-arduino-y-cplusplus) sobre cómo usar Arduino y C++.
+
 ### Mapeador
 Tras una profunda lluvia de ideas se asignan las siguientes tareas:
 * Añadir función que calcule ángulo entre 2 vectores en vector.* para @Fer014
