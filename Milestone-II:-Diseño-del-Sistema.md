@@ -4,3 +4,10 @@ funcionales y no funcionales de hardware y código de las distintas partes del p
 Previamente a esta tarea definimos los datos que se manejan en distintas funciones del programa y se profundizó más en asuntos del _hardware_; en esta
 tarea nos interesa más trabajar en el _software_ de nuestro proyecto; tanto en la estructura del programa principal ejecutado en el ordenador como en 
 las aplicaciones de las plataformas auxiliares (robot y teclado).
+
+Según la tarea, esto es lo que teníamos que tener;
+* Especificaciones funcionales
+* Refactorización del código
+* Estrategias de monitorización
+
+En este caso trabajamos un poco más por separado los miembros del grupo en sendas tareas con el proyecto. La dificultad principal de la que nos ocupamos ahora mismo es codificar la comunicación entre los programas para transmitir los datos de entrada y salida mencionados.
