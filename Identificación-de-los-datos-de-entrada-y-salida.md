@@ -5,6 +5,7 @@ Las entradas y salidas de datos se han redactado como una sucesión _lineal_ ent
 * El HID o teclado de macros es donde se reciben inicialmente las señales a partir de las cuales el programa principal realizará sus procesos.
 * Hemos concretado que el teclado funciona como un sensor para señales digitales y analógicas; pero lectura de estas últimas se aplazará por ahora.
 * Los datos que entran en el teclado son señales digitales; su transmisión al programa principal se codificará con comandos de __Keyboard.h__.
+* Se utiliza un controlador 32u4 para el teclado.
 
 Tanto la lectura en teclado como la emisión del resultado al programa principal se realiza con operaciones por ahora __muy sencillas__ codificadas en el teclado. Dentro del mapeador estarán preparadas las bibliotecas y funciones más complejas que se ocupan de relacionar las señales recibidas del teclado con los comandos del robot (biblioteca de operaciones con vectores, biblioteca de propiedades del robot).
 ### Mapeador
@@ -15,6 +16,7 @@ Tanto la lectura en teclado como la emisión del resultado al programa principal
 * Las variables y/o constantes necesarias serán manejadas en la librería de propiedades del robot localizada en el mapeador.
     * En los inicios del proyecto se planteó crear una estructura asociada al robot (_template_ del robot) con únicamente tres variables distintas, pero decidimos posponer la definición de una estructura para otro momento.
 * La conexión entre el robot y el ordenador será inalámbrica (_Bluetooth_).
+* El robot funciona con una Arduino UNO Rev3 y la conexión Bluetooth con HC-05;
 
 Coincidimos en que las especificaciones en el modo en que los valores obtenidos son almacenados y transmitidos entre las partes del proyecto, empleando ficheros y definiendo _arrays_ numéricos (matrices) y vectores de estructuras se deja para fases más avanzadas; sin embargo tenemos una idea de los datos que es crucial manejar en el programa para que este pueda realizar su objetivo.
 * Posición en el espacio expresada en coordenadas cartesianas
