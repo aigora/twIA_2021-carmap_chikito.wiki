@@ -6,7 +6,7 @@ tarea nos interesa más trabajar en el _software_ de nuestro proyecto; tanto en 
 las aplicaciones de las plataformas auxiliares (robot y teclado).
 
 Según la tarea, esto es lo que teníamos que tener;
-* Especificaciones funcionales
+* [Especificaciones funcionales](https://github.com/aigora/twIA_2021-carmap_chikito/wiki/Especificaciones-funcionales)
 * Refactorización del código
 * Estrategias de monitorización
 
