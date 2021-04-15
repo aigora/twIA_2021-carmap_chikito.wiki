@@ -1,0 +1,6 @@
+## Diseño del Sistema
+Trabajamos en este paso a partir de las especificaciones hechas en la tarea anterior, de nuevo teniendo en cuenta los requisitos
+funcionales y no funcionales de hardware y código de las distintas partes del proyecto.
+Previamente a esta tarea definimos los datos que se manejan en distintas funciones del programa y se profundizó más en asuntos del _hardware_; en esta
+tarea nos interesa más trabajar en el _software_ de nuestro proyecto; tanto en la estructura del programa principal ejecutado en el ordenador como en 
+las aplicaciones de las plataformas auxiliares (robot y teclado).
